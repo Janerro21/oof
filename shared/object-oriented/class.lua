@@ -59,8 +59,7 @@ end
 
 -- returns a function that runs a class instance init
 function generate_init_function(class_instance, args)
-    return
-    function()
+    return function()
         class_instance.__init(class_instance, unpack(args))
     end
 end
